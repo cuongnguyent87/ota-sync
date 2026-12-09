@@ -1,0 +1,2 @@
+Đồng bộ lịch đặt phòng (Chrome extension).
+Sync thông tin từ các OTA về hệ thống PMS
